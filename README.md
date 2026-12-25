@@ -5,7 +5,7 @@ Security-focused Software Engineer with 4+ years of production experience buildi
 
 ## 🛡️ Security Expertise
 
-*• 🔐 Application Security & Product Security
+• 🔐 Application Security & Product Security
 • 🌐 Web & API Security (OWASP Top 10 & API Security Top 10)
 • 🔄 Secure SDLC (SSDLC), DevSecOps & Secure Code Review
 • 🧪 SAST (SonarQube), DAST (OWASP ZAP) & Vulnerability Management
@@ -16,6 +16,11 @@ Security-focused Software Engineer with 4+ years of production experience buildi
 • ☁️ Cloud & Network Security (AWS EC2/S3, Nmap, Wireshark)
 • 🚨 SIEM Monitoring, Threat Hunting & Incident Response (Splunk, Zeek, Shuffle SOAR)
 • ⚙️ Security Automation & Scripting (Python, Bash, PowerShell)
+* **Application Security Engineer**
+* **Product Security Engineer**
+* **Security Software Engineer**
+* **API Security / DevSecOps Engineer**
+* **Security Engineer**
 
 ## 🚀 Featured Cybersecurity Projects
 ### 🔍 Web Application Vulnerability Assessment & Penetration Testing
