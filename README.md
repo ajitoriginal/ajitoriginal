@@ -5,7 +5,7 @@ Security-focused Software Engineer with 4+ years of production experience buildi
 
 ## 🛡️ Security Expertise
 
-• 🔐 Application Security & Product Security
+*• 🔐 Application Security & Product Security
 • 🌐 Web & API Security (OWASP Top 10 & API Security Top 10)
 • 🔄 Secure SDLC (SSDLC), DevSecOps & Secure Code Review
 • 🧪 SAST (SonarQube), DAST (OWASP ZAP) & Vulnerability Management
