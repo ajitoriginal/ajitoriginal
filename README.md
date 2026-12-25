@@ -16,7 +16,7 @@ Security-focused Software Engineer with 4+ years of production experience buildi
 • ☁️ Cloud & Network Security (AWS EC2/S3, Nmap, Wireshark)
 • 🚨 SIEM Monitoring, Threat Hunting & Incident Response (Splunk, Zeek, Shuffle SOAR)
 • ⚙️ Security Automation & Scripting (Python, Bash, PowerShell)
-* **Application Security Engineer**
+* Application Security Engineer
 * **Product Security Engineer**
 * **Security Software Engineer**
 * **API Security / DevSecOps Engineer**
