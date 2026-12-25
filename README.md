@@ -22,16 +22,21 @@ Security-focused Software Engineer with 4+ years of production experience buildi
 **Burp Suite · Gobuster · Nmap · Kali Linux · OWASP Top 10**
 
 Executed reconnaissance, directory enumeration (Gobuster), and HTTP traffic interception (Burp Suite) against a target web application, identifying 7 security weaknesses across OWASP Top 10 categories (Broken Access Control, Security Misconfiguration, and Information Disclosure). Uncovered exposed admin/config endpoints (/4dm1n/, /c0nf1g/), anonymous FTP access, and client-side HTML disclosures with full remediation patches.
+
 ➡️ **[View Project](https://github.com/ajitoriginal/cybersecurity-portfolio/blob/main/projects/web-application-vapt/README.md)**
 
 ### 🐧 Linux Server Security with Honeypots & IP Blocking
-#### CentOS 9 · Bash · SELinux · OpenSSH · Hydra · WHOIS
+**CentOS 9 · Bash · SELinux · OpenSSH · Hydra · WHOIS**
+
 Built custom Bash log-parsing scripts (b_track_ssh_daily, protect_ssh) to extract attacker IPs from /var/log/secure, enrich threat data via WHOIS, and automatically block brute-force sources via /etc/hosts.deny. Hardened OpenSSH by migrating to a custom port (2222) and configuring enforcing SELinux policies (semanage).
+
 ➡️ **[View Project](https://github.com/ajitoriginal/cybersecurity-portfolio/blob/main/projects/linux-server-hardening-honeypot/README.md)**
 
 ### 🤖 AI-Augmented SOC Implementation for Enterprise Threat Detection & Response
 **Splunk · Zeek · Shuffle (SOAR) · Salesforce LogAI · Docker · MITRE ATT&CK / D3FEND**
+
 Architected a virtualized SOC integrating Splunk Enterprise for centralized log ingestion, Zeek for network telemetry, Salesforce LogAI for anomaly detection, and Shuffle (deployed via Docker) for automated SOAR workflows. Conducted IOC threat hunting and mapped security controls against MITRE D3FEND techniques to calculate coverage gaps.
+
 ➡️ **[View Project](https://github.com/ajitoriginal/cybersecurity-portfolio/blob/main/projects/ai-augmented-soc/README.md)**
 
 ## 📚 Cybersecurity Portfolio
