@@ -5,22 +5,17 @@ Security-focused Software Engineer with 4+ years of production experience buildi
 
 ## 🛡️ Security Expertise
 
-• 🔐 Application Security & Product Security
-• 🌐 Web & API Security (OWASP Top 10 & API Security Top 10)
-• 🔄 Secure SDLC (SSDLC), DevSecOps & Secure Code Review
-• 🧪 SAST (SonarQube), DAST (OWASP ZAP) & Vulnerability Management
-• 🧠 Threat Modeling & MITRE ATT&CK / D3FEND Control Mapping
-• 🔒 Authentication, Authorization, IAM, JWT, OAuth & RBAC
-• 🔎 Vulnerability Assessment & Penetration Testing (VAPT)
-• 🐧 Linux & Windows Server Hardening, SELinux & Active Directory
-• ☁️ Cloud & Network Security (AWS EC2/S3, Nmap, Wireshark)
-• 🚨 SIEM Monitoring, Threat Hunting & Incident Response (Splunk, Zeek, Shuffle SOAR)
-• ⚙️ Security Automation & Scripting (Python, Bash, PowerShell)
-* Application Security Engineer
-* **Product Security Engineer**
-* **Security Software Engineer**
-* **API Security / DevSecOps Engineer**
-* **Security Engineer**
+* 🔐 Application Security & Product Security
+* 🌐 Web & API Security (OWASP Top 10 & API Security Top 10)
+* 🔄 Secure SDLC (SSDLC), DevSecOps & Secure Code Review
+* 🧪 SAST (SonarQube), DAST (OWASP ZAP) & Vulnerability Management
+* 🧠 Threat Modeling & MITRE ATT&CK / D3FEND Control Mapping
+* 🔒 Authentication, Authorization, IAM, JWT, OAuth & RBAC
+* 🔎 Vulnerability Assessment & Penetration Testing (VAPT)
+* 🐧 Linux & Windows Server Hardening, SELinux & Active Directory
+* ☁️ Cloud & Network Security (AWS EC2/S3, Nmap, Wireshark)
+* 🚨 SIEM Monitoring, Threat Hunting & Incident Response (Splunk, Zeek, Shuffle SOAR)
+* ⚙️ Security Automation & Scripting (Python, Bash, PowerShell)
 
 ## 🚀 Featured Cybersecurity Projects
 ### 🔍 Web Application Vulnerability Assessment & Penetration Testing
