@@ -20,6 +20,7 @@ Security-focused Software Engineer with 4+ years of production experience buildi
 ## 🚀 Featured Cybersecurity Projects
 ### 🔍 Web Application Vulnerability Assessment & Penetration Testing
 **Burp Suite · Gobuster · Nmap · Kali Linux · OWASP Top 10**
+
 Executed reconnaissance, directory enumeration (Gobuster), and HTTP traffic interception (Burp Suite) against a target web application, identifying 7 security weaknesses across OWASP Top 10 categories (Broken Access Control, Security Misconfiguration, and Information Disclosure). Uncovered exposed admin/config endpoints (/4dm1n/, /c0nf1g/), anonymous FTP access, and client-side HTML disclosures with full remediation patches.
 ➡️ **[View Project](https://github.com/ajitoriginal/cybersecurity-portfolio/blob/main/projects/web-application-vapt/README.md)**
 
