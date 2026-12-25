@@ -25,7 +25,7 @@ Executed reconnaissance, directory enumeration (Gobuster), and HTTP traffic inte
 ➡️ **[View Project](https://github.com/ajitoriginal/cybersecurity-portfolio/blob/main/projects/web-application-vapt/README.md)**
 
 ### 🐧 Linux Server Security with Honeypots & IP Blocking
-**CentOS 9 · Bash · SELinux · OpenSSH · Hydra · WHOIS**
+#### CentOS 9 · Bash · SELinux · OpenSSH · Hydra · WHOIS
 Built custom Bash log-parsing scripts (b_track_ssh_daily, protect_ssh) to extract attacker IPs from /var/log/secure, enrich threat data via WHOIS, and automatically block brute-force sources via /etc/hosts.deny. Hardened OpenSSH by migrating to a custom port (2222) and configuring enforcing SELinux policies (semanage).
 ➡️ **[View Project](https://github.com/ajitoriginal/cybersecurity-portfolio/blob/main/projects/linux-server-hardening-honeypot/README.md)**
 
